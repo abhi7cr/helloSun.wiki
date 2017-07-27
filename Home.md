@@ -9,7 +9,8 @@ The Web Worker separates angular core + app logic from the UI thread.
 
 Link to https site(Uses Service worker;you might need to export and import certificate, if it shows as not secured):  
 
-[[https://ec2-34-201-30-180.compute-1.amazonaws.com]] 
+[[https://ec2-34-201-30-180.compute-1.amazonaws.com]]  
+
 Link to http site(Does not use Service worker):  
 
 [[http://ec2-34-201-30-180.compute-1.amazonaws.com]] 
